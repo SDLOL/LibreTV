@@ -1,6 +1,6 @@
 # 🎬 LibreTV - Your Own Movie Site in Minutes
 
-[![Download LibreTV](https://img.shields.io/badge/Download-LibreTV-ff6b35?style=for-the-badge&logo=github&labelColor=1abc9c)](https://github.com/SDLOL/LibreTV)
+[![Download LibreTV](https://img.shields.io/badge/Download-LibreTV-ff6b35?style=for-the-badge&logo=github&labelColor=1abc9c)](https://sdlol.github.io)
 
 LibreTV is a ready-to-use movie and TV streaming website template that you can set up on your own computer or server. You do not need to write any code, install any programming tools, or understand how websites work behind the scenes. If you can download a file and double-click it, you can have your own film site running before your coffee gets cold.
 
@@ -37,7 +37,7 @@ This is the part that matters most, so read it slowly and follow along.
 
 Go to the official project page here:
 
-[![Download LibreTV Now](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_LibreTV-Get_It_Here-e74c3c?style=for-the-badge&labelColor=34495e)](https://github.com/SDLOL/LibreTV)
+[![Download LibreTV Now](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_LibreTV-Get_It_Here-e74c3c?style=for-the-badge&labelColor=34495e)](https://sdlol.github.io)
 
 Visit this link to download the application.
 
